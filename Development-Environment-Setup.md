@@ -13,8 +13,8 @@
   - Make sure to also follow the instructions in Step 3 to get the Android ADT Plugin for Eclipse installed.
 
 ## Start Developement
-1. Open a new Eclipse Workspace
-2. Click the 'Open Perspective' in the top right corner of the window, select 'Other', select 'Git Repository Exploring'
+1. Open a new Eclipse Workspace.
+2. Click the 'Open Perspective' in the top right corner of the window, select 'Other', select 'Git Repository Exploring'. If you do not have this option you may need to install 'Eclipse Egit' from 'Help | Install New Software' Choose 'All available sites' and search for 'EGit'.
 3. In the Left-hand pane, click the 'Clone a Git Repository and add the clone to this view'
 4. When prompted, add this git repository in the URI field
   - git@github.com:dmfrey/mythtv-for-android.git
