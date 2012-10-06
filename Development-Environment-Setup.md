@@ -17,4 +17,4 @@
 2. Click the 'Open Perspective' in the top right corner of the window, select 'Other', select 'Git Repository Exploring'. If you do not see this option you need to install 'Eclipse EGit' from 'Help | Install New Software' - Choose 'All available sites' and search for 'EGit'.
 3. In the Left-hand pane, click the 'Clone a Git Repository and add the clone to this view'
 4. When prompted, add this git repository in the URI field
-  - git://github.com/MythTV-Android/mythtv-for-android.git
+  - git://github.com/MythTV-Clients/MythTV-Android-Frontend.git
