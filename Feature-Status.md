@@ -20,6 +20,7 @@
 
 ### Major Changes:
 - [Bug Fixes] (https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues?labels=bug&page=1&state=closed)
+- [Enhancements] (https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues?labels=enhancement&page=1&state=closed)
 - Able to run on Android 4.2
 - New Episode screen with cover art
 - New Recorded layout on tablets
