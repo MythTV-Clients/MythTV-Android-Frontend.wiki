@@ -10,7 +10,7 @@ configured, they will be automatically discovered and configured. A page will
 come up for each backend detected and allow changes to what was discovered.
 Most likely, users can simply press `Save`.
 
-The output would look similar to this:
+The output would look something like this:
 <pre>
 Mythbackend on yourHostName
 http://192.168.1.123:6544/
@@ -27,8 +27,10 @@ automatically.)
 the bus to work, or from a friends home.
 
 ###Why would someone have multiple profiles under `Home` or `Away`?
-Good question. Note that in the current design, the *MythTV Android Frontend*
-device must be used to access a single *MythTV* backend. It is
+The choices are there to allow users to define different paths to a single
+backend.
+Note that in the current design, the *MythTV Android Frontend*
+must be used to access a single *MythTV* backend. It is
 **not** designed to access different backend machines. The key thing to
 remember is that only one `MythTV` database can be used. This exclusion
 also applies to users running multiple backends on virtual machines and
@@ -40,6 +42,13 @@ add `avahi` and `using_libdns_sd` comments
 ###What's required to setup `Away` profiles?
 copy detail from the readme, cause i've never done it
 
-###What if there __are__ two (or more) backends?
+###What if there's a need to switch between two (or more) backends?
 explain how to delete the database and files
 
+###Some icons don't do anything, what's up with that?
+This project is under development and some features haven't been completed.
+For a list of working features, see: [Feature Status](Feature-Status).
+
+###Why are some [Issues](https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues) marked `Invalid`
+If the Issue is the result of some action/problem beyond MAF's control then it's
+closed out as `Invalid`. Don't take it personally!
