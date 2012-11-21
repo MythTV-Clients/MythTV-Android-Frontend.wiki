@@ -6,25 +6,13 @@
 - Music - Not Implemented
 - Pictures - Not Implemented
 
-## Current Beta Release (for users building from source:)
-
-### The buttons:
-
+## Current Development, building on top of 1.0.2
 - Recordings - Works as above.
-- Upcoming - Fully Immplemented
+- Upcoming - Fully Implemented
 - Guide - Fully Implemented
 - Recording Rules - Implemented, Edit and Delete buttons disabled
 - Videos - Not Implemented
 - Music - Not Implemented
 - Pictures - Not Implemented
 
-### Major Changes:
-- [Bug Fixes] (https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues?labels=bug&page=1&state=closed)
-- [Enhancements] (https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues?labels=enhancement&page=1&state=closed)
-- Able to run on Android 4.2
-- New Episode screen with cover art
-- New Recorded layout on tablets
-- Able to delete recordings on the backend
-- Layout refinements all around
-- Number pad added to mythmote
-
+Please see the [1.0.3 Release Notes](1.0.3-Release-Notes) for details.
