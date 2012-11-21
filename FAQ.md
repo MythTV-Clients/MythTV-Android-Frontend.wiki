@@ -1,4 +1,4 @@
-##Work In Progress as of 9/20/2012
+##Work In Progress as of 11/20/2012
 
 ###Is there a quick start guide?
 Yes, this it it!
