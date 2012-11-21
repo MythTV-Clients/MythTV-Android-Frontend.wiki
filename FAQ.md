@@ -56,8 +56,10 @@ at this time, there is no preferences editor for frontends. In order to use
 the *MythMote* functionality, follow the distribution's instructions on installing
 and enabling the *avahi-daemon*.
 
-Additionally, *MythTV* must be compiled with `libdns-sd` enabled. To verify that it is, type: `mythfrontend --version`. The string: `using_libdns_sd` must appear in the output. If it isn't there, seek help via the
-distribution's form or recompile using the `--enable-sdl` option if building from source.
+Additionally, *MythTV* must be compiled with `libdns-sd` enabled. To verify that it is, type:
+`mythfrontend --version`. The string: `using_libdns_sd` must appear in the output. If it isn't
+there, seek help via the distribution's form or recompile using the `--enable-sdl` option if
+building from source.
 
 Once installed and running, the app will be able to
 auto-discover all frontends, and backends.
