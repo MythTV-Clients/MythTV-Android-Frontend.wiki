@@ -19,23 +19,9 @@ Expect to see the `MythTV Status` page. If it doesn't display, the backend might
 be running, or may be running on a version below 0.25.
 
 1. Look at the *MythTV* backend log files.
-*MythTV* doesn't log the messages used by this application by default, they
-must be turned on. Type: `mythbackend --setverbose upnp` (the backend must
-be running 1st.) To turn the messages off, type: `mythbackend --setverbose general`.
-
-    Log files are stored in different places either by the choice of the user
-or the distribution. If the location is unknown, type:
-`ps ax | grep mythbackend | grep -v grep` on the backend. The result
-will look similar to one of these:
-<pre>
-mythbackend --logpath /var/log/mythtv --user mythtv
-mythbackend --syslog local7 --user mythtv
-</pre>
-    If `--logpath` is used, then look in the directory following it for the most active file
-named `mythbackend.<timestamp>.<pid>.log`.
-If `--syslog` is used, then logs are written to `/var/log/syslog`, unless
-`rsyslog` is configured, in which case the typical place for those logs is
-back in `/var/log/mythtv` and the file name is `mythbackend.log`.
+First, determine where the backend's logs are stored. See the
+[Where are the log files?](MythTV-Configuration-Suggestions)
+section here if help is needed.
 
     Now that the log location is known, users can type: `tailf <location of the log file>`
 Then, from the *Android* device, retry whatever was failing and
