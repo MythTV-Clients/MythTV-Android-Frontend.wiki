@@ -31,6 +31,36 @@ building from source.
 Once installed and running, the app will be able to
 auto-discover all frontends, and backends.
 
+###Where are the log files?
+This is a very good question because there isn't a simple answer.
+
+Before even explaining how to find them, a special note (if this isn't
+done, looking at logs could be a waste of time.)
+*MythTV* doesn't log all the messages used by this application by default; they
+must be turned on. Type: `mythbackend --setverbose upnp` (the backend must
+be running 1st.) To turn the messages off, type: `mythbackend --setverbose general`.
+
+Log files are stored in different places. Their directory and filename are the
+choice of the distribution and/or the user. If the location is unknown, type:
+`ps ax | grep mythbackend | grep -v grep` on the backend. The result
+will look (in part) like one of these lines:
+<pre>
+mythbackend --logpath /var/log/mythtv
+mythbackend --syslog local7
+</pre>
+If `--logpath` is used, then look in the directory following it for the most active file
+named `mythbackend.<timestamp>.<pid>.log`.
+If `--syslog` is used, then logs are written to `/var/log/syslog`, **unless**
+`rsyslog` is configured, in which case the typical place for those logs is
+back in `/var/log/mythtv` and the file name is `mythbackend.log`.
+There are good details on [logging](http://www.mythtv.org/wiki/Logging)
+and for [rsyslog](http://www.mythtv.org/wiki/Simple_rsyslog_Configuration)
+in the *MythTV Wiki* pages.
+
+Finally, the most frequently used *MythTV* log for this application is the backend log.
+However, users may be asked to look for others, for example, the `mythtrasncode`log.
+The good news is that it is probably in the same directory found above.
+
 ###*MythTV* logs report missing or inaccessible streaming files
 Look for errors with text like the following:
 <pre>
