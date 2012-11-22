@@ -13,7 +13,7 @@ in this *Wiki* for details.
 
 The output would look something like this:
 <pre>
-Mythbackend on <HostName>
+Mythbackend on SomeHostName
 http://192.168.1.123:6544/
 </pre>
 If the backend doesn't autoconfigure, select: `Add New
