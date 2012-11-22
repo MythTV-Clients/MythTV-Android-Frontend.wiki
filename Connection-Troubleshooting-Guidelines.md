@@ -5,14 +5,14 @@ is OK but videos can't be watched.
 
 As with any device that connects to another over a network,
 sometimes deciding where the problem is can become a guessing
-game. The purpose of this Wiki is, at the very least, to cut
+game. The purpose of this *Wiki* is, at the very least, to cut
 the problem in half and identify if the *Android* device is
 sending messages to the *MythTV* backend or if the backend isn't
 getting or responding to the messages.
 
 ###Connection Tests
-Here are some tests, in increasing complexity that can help
-diagnose the problem:
+Here are some tests, in increasing complexity, that can help
+diagnose a problem:
 
 1. From a browser on the *Android* device go to `http://Backend:6544/`
 Expect to see the `MythTV Status` page. If it doesn't display, the backend might not
@@ -78,7 +78,7 @@ is required.
 If nothing is seen in the backend logs, then the messages from
 the *Android* device aren't getting to it. To see if messages are even
 getting to the backend's host, type the following:
-`tcpdump -c 500 -A 'host <tables/phone IP or hostname>'`
+`tcpdump -c 500 -A 'host <tablet/phone IP or hostname>'`
 Expect to see some cryptic protocol fly by, but there should
 also be some commands that can be recognized, such as:
 <pre>
