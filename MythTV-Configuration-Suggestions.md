@@ -34,3 +34,7 @@ directory choice would be `/var/lib/mythtv/streaming`.
 
 In either case, user `mythtv`, must have read-write permissions on the directory
 chosen and be its owner and group.
+
+###Recordings don't play
+If a distribution or user built *MythTV* (which must be running version 0.25 or higher,)
+without the `--enable-libx264` switch, attempts to transcode and stream video will fail.
