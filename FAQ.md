@@ -21,18 +21,24 @@ automatically or they can be entered manually if something needs changing.)
 
 ###What is the purpose of the `Home` and `Away` choices?
 `Home` is intended for accessing a *MythTV* backend over a home intranet.
+That's most likely going to be a
+[Private Network](http://en.wikipedia.org/wiki/Private_network).
 `Away` was designed for those users that want to access the same
 backend remotely, e.g. while riding
 the bus to work, or from a friends house.
 
 ###Why would someone have multiple profiles under `Home` or `Away`?
-The choices are there to allow users to define different paths to a single
+The choices are there to allow users to define different routs to a single
 backend.
+It's possible that a `Home` user may have more than one route
+to their backend, but it's even more likely that an `Away`
+user would have multiple paths.
+
 Note that in the current design, the *MythTV Android Frontend*
 must be used to access a single *MythTV* backend. It is
 **not** designed to access different backend machines. The key thing to
-remember is that only one *MythTV* database can be used. This rule
-also applies to users running multiple backends on virtual machines and
+remember is that only one *MythTV* database should be accessed. This rule
+also applies to users with multiple backends on virtual machines or
 chroot jails.
 
 ###What if there's a need to switch between two (or more) backends?
@@ -47,6 +53,9 @@ Choose the 'new' backend's profile and exit the screen.
 Select `Home` and data from the 'new' backend will be retrieved automatically.
 
 ###What's required to use `Away` profiles from a remote location?
+There's nothing stopping users from putting
+[Private Network](http://en.wikipedia.org/wiki/Private_network)
+addresses here, but the real intent is for access outside of the home.
 Please see: [Access MythTV Master Backend via SSH](Access-MythTV-Master-Backend-via-SSH)
 
 ###Some icons don't do anything, what's up with that?
@@ -62,11 +71,12 @@ If the Issue is the result of some action/problem beyond *MythTV Android Fronten
 closed out as `Invalid`. Also, if the user was asked to supply more data and didn't, the issue will
 be closed in about a month. Don't take it personally, besides, they can always be reopened.
 
-###What if someone wants to contribute to this *Wiki*?
+<!--###What if someone wants to contribute to this *Wiki*?
 Go for it. Please try to keep the format consistent.
 - Speak in the third person (you haven't seen any reference to I or you 'til now.)
 - Proper names are enclosed in asterisks, so \*Name\* becomes *Name*
 - Commands/Buttons etc. are always enclosed in grave accents, so \`Preferences\` becomes `Preferences`
+-->
 
 ###Troubleshooting connection/results problems
 Please see: [Connection Troubleshooting Guidelines](Connection-Troubleshooting-Guidelines)
