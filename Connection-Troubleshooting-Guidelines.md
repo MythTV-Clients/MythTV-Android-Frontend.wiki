@@ -26,7 +26,7 @@ be running 1st.) To turn the messages off, type: `mythbackend --setverbose gener
     Log files are stored in different places either by the choice of the user
 or the distribution. If the location is unknown, type:
 `ps ax | grep mythbackend | grep -v grep` on the backend. The result
-will look similar to one this:
+will look similar to one of these:
 <pre>
 mythbackend --logpath /var/log/mythtv --user mythtv
 mythbackend --syslog local7 --user mythtv
@@ -50,55 +50,12 @@ see what the logs are saying.
 2012-11-21 10:57:20.390895 I [3384/4916] HttpServer77 httprequest.cpp:339 (SendResponseFile) - SendResponseFile ( /usr/local/share/mythtv/html/index.html )
 2012-11-21 10:57:20.390945 I [3384/4916] HttpServer77 httprequest.cpp:892 (TestMimeType) - HTTPRequest::TestMimeType(/usr/local/share/mythtv/html/index.html) - type is text/html
 2012-11-21 10:57:20.391081 I [3384/4916] HttpServer77 httprequest.cpp:575 (SendFile) - SendResponseFile : --- size = 0, offset = 3040, sent = 3040
-2012-11-21 10:57:20.553760 I [3384/4916] HttpServer77 httprequest.cpp:1339 (ExtractMethodFromURL) - ExtractMethodFromURL(end) :  : /
-2012-11-21 10:57:20.553879 I [3384/4916] HttpServer77 httprequest.cpp:230 (SendResponse) - HTTPRequest::SendResponse( File ) :200 OK -> 192.168.10.139:
-2012-11-21 10:57:20.553888 I [3384/4916] HttpServer77 httprequest.cpp:339 (SendResponseFile) - SendResponseFile ( /usr/local/share/mythtv/html/index.html )
-2012-11-21 10:57:20.553935 I [3384/4916] HttpServer77 httprequest.cpp:892 (TestMimeType) - HTTPRequest::TestMimeType(/usr/local/share/mythtv/html/index.html) - type is text/html
-2012-11-21 10:57:20.554065 I [3384/4916] HttpServer77 httprequest.cpp:575 (SendFile) - SendResponseFile : --- size = 0, offset = 3040, sent = 3040
-2012-11-21 10:57:20.714886 I [3384/4916] HttpServer77 httprequest.cpp:1339 (ExtractMethodFromURL) - ExtractMethodFromURL(end) : GetVideoSourceList : /Channel
-2012-11-21 10:57:20.714910 I [3384/4916] HttpServer77 servicehost.cpp:281 (ProcessRequest) - ServiceHost::ProcessRequest: GetVideoSourceList : GET /Channel/GetVideoSourceList HTTP/1.1
-2012-11-21 10:57:20.715940 I [3384/4916] HttpServer77 httprequest.cpp:243 (SendResponse) - HTTPRequest::SendResponse(xml/html) () :200 OK -> 192.168.10.139: 4
-2012-11-21 10:57:20.715962 I [3384/4916] HttpServer77 httprequest.cpp:264 (SendResponse) - HTTPRequest::SendResponse("40f7014ceca4ad9ec797b98097dc686d20594bd3") - Cached
 </pre>
 
     From the Home screen, pressing Recording Rules will generate lines like this:
 <pre>
 2012-11-21 10:58:40.958152 I [3384/4916] HttpServer77 httprequest.cpp:1339 (ExtractMethodFromURL) - ExtractMethodFromURL(end) : GetRecordingArtwork : /Content
 2012-11-21 10:58:40.958178 I [3384/4916] HttpServer77 servicehost.cpp:281 (ProcessRequest) - ServiceHost::ProcessRequest: GetRecordingArtwork : GET /Content/GetRecordingArtwork?Inetref=&Type=Banner HTTP/1.1
-2012-11-21 10:58:40.958652 E [3384/4916] HttpServer77 services/content.cpp:125 (GetImageFile) - GetFile - FileName missing.
-2012-11-21 10:58:40.958759 E [3384/4916] HttpServer77 servicehost.cpp:134 (Invoke) - MethodInfo::Invoke - An Exception Occurred: GetFile - FileName missing.
-2012-11-21 10:58:40.958798 E [3384/4916] HttpServer77 servicehost.cpp:405 (ProcessRequest) - GetFile - FileName missing.
-2012-11-21 10:58:40.958857 I [3384/4916] HttpServer77 httprequest.cpp:243 (SendResponse) - HTTPRequest::SendResponse(xml/html) () :500 Internal Server Error -> 192.168.10.139: 1
-2012-11-21 10:58:41.495490 I [3384/4916] HttpServer77 httprequest.cpp:1339 (ExtractMethodFromURL) - ExtractMethodFromURL(end) : GetRecordingArtwork : /Content
-2012-11-21 10:58:41.495515 I [3384/4916] HttpServer77 servicehost.cpp:281 (ProcessRequest) - ServiceHost::ProcessRequest: GetRecordingArtwork : GET /Content/GetRecordingArtwork?Inetref=&Type=Banner HTTP/1.1
-2012-11-21 10:58:41.495988 E [3384/4916] HttpServer77 services/content.cpp:125 (GetImageFile) - GetFile - FileName missing.
-2012-11-21 10:58:41.496052 E [3384/4916] HttpServer77 servicehost.cpp:134 (Invoke) - MethodInfo::Invoke - An Exception Occurred: GetFile - FileName missing.
-2012-11-21 10:58:41.496090 E [3384/4916] HttpServer77 servicehost.cpp:405 (ProcessRequest) - GetFile - FileName missing.
-2012-11-21 10:58:41.496152 I [3384/4916] HttpServer77 httprequest.cpp:243 (SendResponse) - HTTPRequest::SendResponse(xml/html) () :500 Internal Server Error -> 192.168.10.139: 1
-2012-11-21 10:59:18.460048 I [3384/5003] ProcessRequest mainserver.cpp:1395 (HandleAnnounce) - MainServer::ANN Monitor
-2012-11-21 10:59:18.460062 I [3384/5003] ProcessRequest mainserver.cpp:1397 (HandleAnnounce) - adding: mc0 as a client (events: 0)
-2012-11-21 10:59:18.460612 I [3384/5003] ProcessRequest mainserver.cpp:1395 (HandleAnnounce) - MainServer::ANN Monitor
-2012-11-21 10:59:18.460626 I [3384/5003] ProcessRequest mainserver.cpp:1397 (HandleAnnounce) - adding: mc0 as a client (events: 1)
-2012-11-21 10:59:30.007275 I [3384/4916] HttpServer77 httprequest.cpp:1339 (ExtractMethodFromURL) - ExtractMethodFromURL(end) :  : /
-2012-11-21 10:59:30.007410 I [3384/4916] HttpServer77 httprequest.cpp:230 (SendResponse) - HTTPRequest::SendResponse( File ) :200 OK -> 192.168.10.139:
-2012-11-21 10:59:30.007423 I [3384/4916] HttpServer77 httprequest.cpp:339 (SendResponseFile) - SendResponseFile ( /usr/local/share/mythtv/html/index.html )
-2012-11-21 10:59:30.007472 I [3384/4916] HttpServer77 httprequest.cpp:892 (TestMimeType) - HTTPRequest::TestMimeType(/usr/local/share/mythtv/html/index.html) - type is text/html
-2012-11-21 10:59:30.007614 I [3384/4916] HttpServer77 httprequest.cpp:575 (SendFile) - SendResponseFile : --- size = 0, offset = 3040, sent = 3040
-2012-11-21 10:59:30.435087 I [3384/4916] HttpServer77 httprequest.cpp:1339 (ExtractMethodFromURL) - ExtractMethodFromURL(end) : GetRecordedList : /Dvr
-2012-11-21 10:59:30.435112 I [3384/4916] HttpServer77 servicehost.cpp:281 (ProcessRequest) - ServiceHost::ProcessRequest: GetRecordedList : GET /Dvr/GetRecordedList HTTP/1.1
-2012-11-21 10:59:30.763380 I [3384/4916] HttpServer77 httprequest.cpp:243 (SendResponse) - HTTPRequest::SendResponse(xml/html) () :200 OK -> 192.168.10.139: 4
-2012-11-21 10:59:36.177617 I [3384/4916] HttpServer77 httprequest.cpp:1339 (ExtractMethodFromURL) - ExtractMethodFromURL(end) : GetRecordingArtwork : /Content
-2012-11-21 10:59:36.177642 I [3384/4916] HttpServer77 servicehost.cpp:281 (ProcessRequest) - ServiceHost::ProcessRequest: GetRecordingArtwork : GET /Content/GetRecordingArtwork?Inetref=&Type=Banner HTTP/1.1
-2012-11-21 10:59:36.178146 E [3384/4916] HttpServer77 services/content.cpp:125 (GetImageFile) - GetFile - FileName missing.
-2012-11-21 10:59:36.178221 E [3384/4916] HttpServer77 servicehost.cpp:134 (Invoke) - MethodInfo::Invoke - An Exception Occurred: GetFile - FileName missing.
-2012-11-21 10:59:36.178259 E [3384/4916] HttpServer77 servicehost.cpp:405 (ProcessRequest) - GetFile - FileName missing.
-2012-11-21 10:59:36.178315 I [3384/4916] HttpServer77 httprequest.cpp:243 (SendResponse) - HTTPRequest::SendResponse(xml/html) () :500 Internal Server Error -> 192.168.10.139: 1
-2012-11-21 10:59:36.782438 I [3384/4916] HttpServer77 httprequest.cpp:1339 (ExtractMethodFromURL) - ExtractMethodFromURL(end) : GetRecordingArtwork : /Content
-2012-11-21 10:59:36.782463 I [3384/4916] HttpServer77 servicehost.cpp:281 (ProcessRequest) - ServiceHost::ProcessRequest: GetRecordingArtwork : GET /Content/GetRecordingArtwork?Inetref=&Type=Banner HTTP/1.1
-2012-11-21 10:59:36.782960 E [3384/4916] HttpServer77 services/content.cpp:125 (GetImageFile) - GetFile - FileName missing.
-2012-11-21 10:59:36.783025 E [3384/4916] HttpServer77 servicehost.cpp:134 (Invoke) - MethodInfo::Invoke - An Exception Occurred: GetFile - FileName missing.
-2012-11-21 10:59:36.783063 E [3384/4916] HttpServer77 servicehost.cpp:405 (ProcessRequest) - GetFile - FileName missing.
-2012-11-21 10:59:36.783118 I [3384/4916] HttpServer77 httprequest.cpp:243 (SendResponse) - HTTPRequest::SendResponse(xml/html) () :500 Internal Server Error -> 192.168.10.139: 1
 </pre>
 
     Home, Recordings results in lines like this:
@@ -136,8 +93,8 @@ This is a graphical interface with excellent displays and protocol analysis
 features, however, if a user hasn't had any experience with it, it may present too
 much of a learning curve to be of value.
 
-The messages captured will, of course, be the same as with the previous steps,
-but in a much easier to read format. Also, setting a filter to:
+The messages captured will, of course, be the same as with the previous step,
+but in a much easier to read format. Setting a filter to:
 `ip.host == <tablet/phone hostname/ip address>` will remove any other traffic
-on the users network. The output can be saved in a file and `pastebinit <filename>` can
-be used to post it for others to look at.
+on the users network. The output can be saved in a file. Typing: `pastebinit <filename>` can
+will return a URL that can be pasted in *Issues* for others to look at.
