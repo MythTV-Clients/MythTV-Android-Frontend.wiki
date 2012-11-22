@@ -13,7 +13,7 @@ exposing it to the public internet.
 `man ssh` is probably a good start.
 If the distribution is *Mythbuntu* or *LinHES* this is probably already done.
 1. Enable *SSH* access on a home router
-- This is also specific to each router. Just be sure to setup the appropriate port forwarding for *SSH* traffic.
+  - This is also specific to each router. Just be sure to setup the appropriate port forwarding for *SSH* traffic.
 1. Optionally, setup an *SSH Key Pair*, this should be completed on your client,
 not the *MythTV* Master Backend
   - Open a terminal and enter `ssh-keygen -t rsa -b 1024`
