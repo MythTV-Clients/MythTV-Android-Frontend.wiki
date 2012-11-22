@@ -14,7 +14,7 @@ getting or responding to the messages.
 Here are some tests, in increasing complexity that can help
 diagnose the problem:
 
-1. From a browser on the *Android* device go to `http://Backend:6544/stuff`
+1. From a browser on the *Android* device go to `http://Backend:6544/`
 Expect to see the `MythTV Status` page. If it doesn't display, the backend might not
 be running, or may be running on a version below 0.25.
 
