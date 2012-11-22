@@ -15,7 +15,7 @@ Visit our
 [github repository](https://github.com/MythTV-Clients/MythTV-Android-Frontend)
 to see the code, read our [FAQ](https://github.com/MythTV-Clients/MythTV-Android-Frontend/wiki/FAQ)
 or send us [issues and feedback](https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues)
-[.](_QAFTEST)
+[.](https://github.com/MythTV-Clients/MythTV-Android-Frontend/wiki/_QAFTEST)
 
 ###About *MythTV*
 *MythTV* is a Free Open Source software digital video recorder
