@@ -13,9 +13,7 @@ Connect to any *MythTV* Frontends on the network and control them.
 
 Visit our
 [github repository](https://github.com/MythTV-Clients/MythTV-Android-Frontend)
-to see the code, read our
-[FAQ](FAQ)
-or send us
+to see the code, read our [FAQ](FAQ) or send us
 [issues and feedback](https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues).
 
 ###About *MythTV*
