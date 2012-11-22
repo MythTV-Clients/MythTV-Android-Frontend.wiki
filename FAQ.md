@@ -22,10 +22,10 @@ correct IP address (the `http://` and trailing `:6544/` will be added
 automatically or they can be entered manually if something needs changing.)
 
 ###What is the purpose of the `Home` and `Away` choices?
-`Home` is probably all that most users need.
+`Home` is intended for accessing a *MythTV* backend over a home intranet.
 `Away` was designed for those users that want to access the same
-*MythTV* backend outside of their home intranet, e.g. while riding
-the bus to work, or from a friends home.
+backend remotely, e.g. while riding
+the bus to work, or from a friends house.
 
 ###Why would someone have multiple profiles under `Home` or `Away`?
 The choices are there to allow users to define different paths to a single
