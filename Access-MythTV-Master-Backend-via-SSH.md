@@ -39,7 +39,7 @@ Host \<master_backend_hostname\> (master_backend_hostname is a *Dynamic DNS* ent
 LocalForward 6544 localhost:6544
 LocalForward 6547 localhost:6547 (optional)
 </pre>
-5. SSH into the *MythTV* Master Backend and leave the window open.
+5. `ssh` into the *MythTV* Master Backend and leave the window open.
 6. Open a web browser, enter `http://localhost:6544` into the address bar.
    - The features of the *MythTV* Master Backend can now be accessed, including APIs for all of the MythServices running on the backend
 7. Open a web browser, enter `http://localhost:6547` into the address bar.
@@ -48,14 +48,14 @@ LocalForward 6547 localhost:6547 (optional)
 ### Accessing a *MythTV* Master Backend from an *Android* device outside of the home network via *ConnectBot*
 
 1. Install [*ConnectBot*](https://play.google.com/store/apps/details?id=org.connectbot&feature=nav_result#?t=W251bGwsMSwyLDNd)
-1. Setup an SSH connection to the *MythTV* Master Backend
+1. Setup an *SSH* connection to the *MythTV* Master Backend
   - `user@mythtv.dyndns.org`, replace with your *Dynamic DNS* entry
 1. Once connected, press the `Menu` button and select `Port Forwards`
   - Setup a `Local Port Forward` for port `6544` to `localhost:6544`
 1. Open *MythTV* for *Android*
-  - Click `PREFS`
-  - Create a new `Away Profile`
-  - Enter a `Name` and `http://localhost:6544/` for the address
+  - Click `Preferences`
+  - Create a new `Away` Profile
+  - Choose a `Name` and enter `http://localhost:6544/` for the address
 
 You can now connect *MythTV Android Frontend* to your *MythTV* Master Backend
 while not on your home network.
