@@ -96,5 +96,5 @@ much of a learning curve to be of value.
 The messages captured will, of course, be the same as with the previous step,
 but in a much easier to read format. Setting a filter to:
 `ip.host == <tablet/phone hostname/ip address>` will remove any other traffic
-on the users network. The output can be saved in a file. Typing: `pastebinit <filename>` can
+on the users network. The output can be saved in a file. Typing: `pastebinit <filename>`
 will return a URL that can be pasted in *Issues* for others to look at.
