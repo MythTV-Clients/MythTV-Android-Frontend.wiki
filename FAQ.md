@@ -10,29 +10,29 @@ allow changes to what was discovered.
 Most likely, users can simply press `Save`.
 
 The output would look something like this:
-<pre>
-Mythbackend on SomeHostName
-http://192.168.1.123:6544/
-</pre>
+
+    Mythbackend on <SomeHostName>
+    http://192.168.1.123:6544/
+
 If the backend doesn't autoconfigure, select: `Add New
 Home Profile` and enter a profile name and the
 correct IP address (the `http://` and trailing `:6544/` will be added
 automatically or they can be entered manually if something needs changing.)
 
 ###What is the purpose of the `Home` and `Away` choices?
-`Home` is intended for accessing a *MythTV* backend over a home intranet.
-That's most likely going to be a
+`Home` is intended for accessing a *MythTV* backend within an intranet.
+That's most likely going to be a home
 [Private Network](http://en.wikipedia.org/wiki/Private_network).
 `Away` was designed for those users that want to access the same
 backend remotely, e.g. while riding
 the bus to work, or from a friends house.
 
 ###Why would someone have multiple profiles under `Home` or `Away`?
-The choices are there to allow users to define different routs to a single
+The choices are there to allow users to define different routes to a single
 backend.
 It's possible that a `Home` user may have more than one route
 to their backend, but it's even more likely that an `Away`
-user would have multiple paths.
+user would have multiple routes.
 
 Note that in the current design, the *MythTV Android Frontend*
 must be used to access a single *MythTV* backend. It is
@@ -49,8 +49,8 @@ Using the *Android*'s tools,`Force stop` the application, `Clear data`,
 `/Root/Android/data/org.mythtv/cache`
 and delete all of them. Restart the application
 and from the initial screen, select `Preferences` and `Selected Home Profile`.
-Choose the 'new' backend's profile and exit the screen.
-Select `Home` and data from the 'new' backend will be retrieved automatically.
+Choose the 'other' backend's profile and exit the screen.
+Select `Home` and data from the 'other' backend will be retrieved automatically.
 
 ###What's required to use `Away` profiles from a remote location?
 There's nothing stopping users from putting
@@ -64,7 +64,7 @@ For a list of working features, see: [Feature Status](Feature-Status).
 
 ###Explain the status of some entries on the *Issues* page.
 Users are encouraged to submit bugs or questions on on the
- [Issues pages](https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues).
+[Issues pages](https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues).
 So isn't it rude to mark some entries `Invalid`?
 
 If the Issue is the result of some action/problem beyond *MythTV Android Frontend*'s control then it's
