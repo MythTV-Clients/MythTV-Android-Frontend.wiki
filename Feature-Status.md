@@ -1,4 +1,4 @@
-## Initial Release:
+## Initial Beta Release (1.0.2):
 - Recordings - Works, Requires an external player that supports HLS like bsplayer lite for streaming.
 - Upcoming - Not Implemented
 - Guide - Not Implemented
@@ -6,7 +6,7 @@
 - Music - Not Implemented
 - Pictures - Not Implemented
 
-## Current Development, building on top of 1.0.2
+## Current Beta Release (1.0.3):
 - Recordings - Works as above.
 - Upcoming - Fully Implemented
 - Guide - Fully Implemented
