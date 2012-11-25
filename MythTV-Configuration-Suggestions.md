@@ -13,7 +13,7 @@ MythTV Version : v0.27-pre-85-g6122c1b
 and the version **must** be `v0.25` or higher.
 
 ###What are the requirements for *Mythtv for Android* and *Zeroconf*?
-*Mythtv for Andriod* tries to locate all *MythTV* backend and frontend machines.
+*Mythtv Android Frontend* tries to locate all *MythTV* backend and frontend machines.
 In order for the application to automatically discover these services, make sure
 that the `avahi-daemon` is running.
 Type: `ps ax | grep avahi | grep -v grep` to check.
