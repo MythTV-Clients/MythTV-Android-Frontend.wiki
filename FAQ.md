@@ -5,11 +5,11 @@ On the initial page, look in the upper right for the wrench icon.
 Select it and the `Preferences` page will appear. In the middle of the right column,
 look for: `Scan Network` and select it. If the *MythTV* backend(s) are [properly
 configured](MythTV-Configuration-Suggestions), they will be automatically
-discovered and configured. A page will come up for each backend detected and
-allow changes to what was discovered.
+discovered and configured. A page will come up for each backend detected to
+allow changes.
 Most likely, users can simply press `Save`.
 
-The output would look something like this:
+Backend settings would look something like this:
 
     Mythbackend on <SomeHostName>
     http://192.168.1.123:6544/
@@ -35,8 +35,7 @@ to their backend, but it's even more likely that an `Away`
 user would have multiple routes.
 
 Note that in the current design, the *MythTV Android Frontend*
-must be used to access a single *MythTV* backend. It is
-**not** designed to access different backend machines. The key thing to
+may only be used to access a single *MythTV* backend. The key thing to
 remember is that only one *MythTV* database should be accessed. This rule
 also applies to users with multiple backends on virtual machines or
 chroot jails.
@@ -52,7 +51,7 @@ and from the initial screen, select `Preferences` and `Selected Home Profile`.
 Choose the 'other' backend's profile and exit the screen.
 Select `Home` and data from the 'other' backend will be retrieved automatically.
 
-###What's required to use `Away` profiles from a remote location?
+###What's required to set up `Away` profiles for a remote location?
 There's nothing stopping users from putting
 [Private Network](http://en.wikipedia.org/wiki/Private_network)
 addresses here, but the real intent is for access outside of the home.
@@ -70,13 +69,6 @@ So isn't it rude to mark some entries `Invalid`?
 If the Issue is the result of some action/problem beyond *MythTV Android Frontend*'s control then it's
 closed out as `Invalid`. Also, if the user was asked to supply more data and didn't, the issue will
 be closed in about a month. Don't take it personally, besides, they can always be reopened.
-
-<!--###What if someone wants to contribute to this *Wiki*?
-Go for it. Please try to keep the format consistent.
-- Speak in the third person (you haven't seen any reference to I or you 'til now.)
-- Proper names are enclosed in asterisks, so \*Name\* becomes *Name*
-- Commands/Buttons etc. are always enclosed in grave accents, so \`Preferences\` becomes `Preferences`
--->
 
 ###Troubleshooting connection/results problems
 Please see: [Connection Troubleshooting Guidelines](Connection-Troubleshooting-Guidelines)
