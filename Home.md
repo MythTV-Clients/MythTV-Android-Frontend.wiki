@@ -6,7 +6,7 @@ Stream the recordings, see what's upcoming, check recording rules or view the pr
 Access the content from a home network or while out and about with a phone
 or tablet's data connection.
 
-[Version 1.0.3 Release Notes](https://github.com/MythTV-Clients/MythTV-Android-Frontend/wiki/1.0.3-Release-Notes)
+[Version 1.0.4 Release Notes](https://github.com/MythTV-Clients/MythTV-Android-Frontend/wiki/1.0.4-Release-Notes)
 
 *MythMote* is fully integrated into *MythTV Android Frontend*.
 Connect to any *MythTV* Frontends on the network and control them.
