@@ -25,7 +25,7 @@ and enabling the *avahi-daemon*.
 
 Additionally, *MythTV* must be compiled with `libdns-sd` enabled. To verify that it is, type:
 `mythfrontend --version`. The string: `using_libdns_sd` must appear in the output. If it isn't
-there, seek help via the distribution's form or recompile using the `--enable-sdl` option if
+there, seek help via the distribution's form or recompile using the `--enable-libdns-sd` option if
 building from source.
 
 Once installed and running, the app will be able to
