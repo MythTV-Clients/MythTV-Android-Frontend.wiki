@@ -1,6 +1,6 @@
 # Button to Keycode Translation
 
-``Mythmote`` used the ``Services API`` to send keycodes to the
+`Mythmote` used the `Services API` to send keycodes to the
 frontend. For example:
 
     http://<frontendIP>:6547/Frontend/SendAction?Action=SELECT
@@ -12,43 +12,43 @@ Would return the following to a browser:
 The following list maps the icon to the keycode sent:
 
 ## 1st Screen
-- Channel up -> CHANNELUP
+- TV+ (Channel up) -> CHANNELUP
 - Bulb ->INFO
 - Up Arrow -> UP
 - TV Guide -> GUIDE
-- Volume Up -> VOLUMEUP
+- Speaker))) (Volume Up) -> VOLUMEUP
 
 ***
 
-- Channel Back -> PREVCHAN
+- TV< (Channel Back) -> PREVCHAN
 - Left Arrow -> LEFT
 - Square -> SELECT
 - Right Arrow -> RIGHT
-- Mute -> MUTE
+- Speakerx (Mute) -> MUTE
 
 ***
 
-- Channel Down -> CHANNELDOWN
-- Escape -> ESCAPE
+- TV- (Channel Down) -> CHANNELDOWN
+- Circled Arrow (Escape) -> ESCAPE
 - Down Arrow -> DOWN
 - Menu -> MENU
-- Volume Down -> VOLUMEDOWN
+- Speaker) (Volume Down) -> VOLUMEDOWN
 
 ***
 
 - Red Dot -> TOGGLERECORD
 - Square -> STOPPLAYBACK
-- Pause -> PAUSE
+- Vertical Bars (Pause) -> PAUSE
 - Play -> PLAYBACK
 
 ***
 
-- Rewind to start -> JUMPRWND
-- Rewind -> RWNDSTKY
-- Forward -> FFWDSTKY
-- Forward to end -> JUMPFFWD
+- |<< (Rewind to start) -> JUMPRWND
+- << (Fast Rewind) -> RWNDSTKY
+- >> (Fast Forward) -> FFWDSTKY
+- >>| (Forward to end) -> JUMPFFWD
 
 ## 2nd Screen
-- 0-1 -> 0-9
+- 0-9 -> 0-9
 - Delete -> BACKSPACE
 - Enter -> SELECT
