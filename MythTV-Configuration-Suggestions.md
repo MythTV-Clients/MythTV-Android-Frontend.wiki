@@ -62,7 +62,7 @@ Finally, the most frequently used *MythTV* log for this application is the backe
 However, users may be asked to look for others, for example, the `mythtrasncode`log.
 The good news is that it is probably in the same directory found above.
 
-###*MythTV* logs report missing or inaccessible streaming files
+###No playback: *MythTV* logs report missing or inaccessible streaming files
 Look for errors with text like the following:
 <pre>
 Error: Could not create builtinStorage Group directory '/home/mythtv/.mythtv/tmp/hls' for 'Streaming'
