@@ -23,14 +23,13 @@ at this time, there is no preferences editor for frontends. In order to use
 the *MythMote* functionality, follow the distribution's instructions on installing
 and enabling the *avahi-daemon*.
 
-Additionally, *MythTV* must be compiled with `libdns-sd` enabled. To verify that it is, type:
+*MythTV* must be compiled with `libdns-sd` enabled. To verify that it is, type:
 `mythfrontend --version`. The string: `using_libdns_sd` must appear in the output. If it isn't
 there, seek help via the distribution's form or be sure that the `--disable-libdns-sd` option
 wasn't used if building from source. Builds also need the proper header files, `apt-get install
 libdnssd-dev` in *Ubuntu*, (expect to have: `dns_sd.h`.)
 
-Once installed and running, the app will be able to
-auto-discover all frontends, and backends.
+Finally, the backend must not be started with the `--noupnp` option.
 
 ###Where are the log files?
 This is a very good question because there isn't a simple answer.
