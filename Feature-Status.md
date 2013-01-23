@@ -1,3 +1,9 @@
+### `Live TV` Comment
+Some users have asked about using `Live TV` with this
+application. Note that the *MythTV Services API* does not support `Live TV`, therefore,
+*MythTV Android Frontend* can't support it.
+
+
 ## 1.0.2 - Initial Beta Release:
 - Recordings - Works, Requires an external player that supports HLS like bsplayer lite for streaming.
 - Upcoming - Not Implemented
