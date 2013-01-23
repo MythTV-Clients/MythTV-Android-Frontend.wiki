@@ -1,7 +1,7 @@
 ###The "Cut It In Half" Introduction
 The phone/tablet is all setup and yet messages or (lack of) results keep suggesting
 that the *MythTV* backend can't be reached.  Or, the connection
-is OK but videos can't be watched.
+is OK but recordings can't be watched.
 
 As with any device that connects to another over a network,
 sometimes deciding where the problem is can become a guessing
@@ -58,10 +58,10 @@ see what the logs are saying. Type: `control-C` to abort the `tailf`.
 2012-11-01 16:42:17.608741 I [2758/5013] HttpServer97 httprequest.cpp:243 (SendResponse) - HTTPRequest::SendResponse(xml/html) () :200 OK -> 192.168.10.139: 4
 </pre>
 
-###Note that the next two suggestions are really debugging level tools.
+###Note that the following suggestions are really debugging level tools.
 They shouldn't be required by a user of this application. They're just here to
 document their availability and get users started if that level of analysis
-is required.
+is needed.
 
 1. `tcpdump`
 
@@ -103,3 +103,10 @@ on the users network. The output can be saved in a file. Typing: `pastebinit <fi
 will return a URL that can be pasted in
 [*Issues*](https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues)
 for others to look at.
+
+1. *tshark*
+
+    A command line version of the above. An example is:
+<pre>
+    tshark -i eth0 -ta -N nmt -T text -f "host tab0" -x
+</pre>
