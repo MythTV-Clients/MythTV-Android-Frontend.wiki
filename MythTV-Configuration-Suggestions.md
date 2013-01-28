@@ -29,7 +29,30 @@ there, seek help via the distribution's form or be sure that the `--disable-libd
 wasn't used if building from source. Builds also need the proper header files, `apt-get install
 libdnssd-dev` in *Ubuntu*, (expect to have: `dns_sd.h`.)
 
-Finally, the backend must not be started with the `--noupnp` option.
+The backend must not be started with the `--noupnp` option.
+
+Finally, there have been two confirmed reports that if the backend's hostname
+contains a dot, then *Mythtv Android Frontend* won't discover the backend.
+Consider these basic `/etc/hosts` entries.
+
+    192.168.1.123 mythhost.local mythhost
+    192.168.1.123 mythost.local
+
+The first line above will work. The second won't. __Caution__: changing
+hostnames may be simple, but, remember that the hostname is used by
+*MythTV* as a profile name for database access. If the hostname is changed,
+`mythtv-setup` must be rerun. IP addresses, capture cards, inputs and
+Storage Groups will need to be redone at a minimum.
+
+It is also legal to leave the machine's hostname alone and change the
+profile name in `config.xml` (and `mysql.txt` if running on 0.25.) The 
+default value (meaning use the system's hostname) follows:
+
+    config.xml: <LocalHostName>my-unique-identifier-goes-here</LocalHostName>
+    mysql.txt:  LocalHostName=my-unique-identifier-goes-here
+
+The same caution applies here. If this method is chosen, be sure to change 
+_all_ copies of the files.
 
 ###Where are the log files?
 This is a very good question because there isn't a simple answer.
