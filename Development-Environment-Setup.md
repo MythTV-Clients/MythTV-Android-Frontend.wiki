@@ -1,26 +1,115 @@
-# What is this for?
+#This Wiki is under construction, but it's in pretty good shape.
+
+#TODO: When asked to restart, say no for Egit and yes after Maven
+
+# What's this for?
 Some users may want to build *MythTV-Android-Frontend* from source. This enables them to
-get the latest version of the code and even make local changes to suit their needs.
+get the latest version of the code, use enhanced debugging tools
+and even make local changes to suit their needs.
 
-Here is how to get started.
+In the following, there are references to *ADT* and *Eclipse*.
+They are defined as follows:
+ -  *ADT*, the *Android Developer Tools*
+ - *Eclipse*, a Software Development Kit
 
-## Prerequisite Downloads
-1. [*Eclipse for Java*](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/indigosr2)
-1. [*Android SDK*](http://developer.android.com/sdk/index.html) 
-1. *Android ADT Plugin for Eclipse* (installed during *Android SDK* installation)
+Here's how to get started.
 
-## Instructions
-1. Download a copy of *Eclipse for Java* appropriate to your environment
-  - Choose a directory, extract it and save the result or run the installer for your environment
-1. Download the *Android SDK*
-  - Follow these [Instructions](http://developer.android.com/sdk/installing.html) to setup the *Android developer tools*.
-  - Make sure to also follow the instructions in `Step 3` to get the *Android ADT Plugin for Eclipse* installed.
+## Download the *Android* Software Development Kit (SDK) Bundle
+1. Go to the [*Android SDK*](http://developer.android.com/sdk/index.html) page
+1. Click on `Download` and select the proper `Package` for the host's `Platform`
+1. Agree to the `terms and conditions`
+1. In this *Wiki* the download directory will be `~/source`
+1. Note that these instructions were developed on *\*buntu* platforms
 
-## Start Development
-1. Open a new `Eclipse Workspace`.
-1. Click the `Open Perspective` in the top right corner of the window, select` Other`, select `Git Repository Exploring`. If the option isn't seen, install *Eclipse EGit* from `Help | Install New Software` - Choose `All available sites` and search for `EGit`.
-1. In the Left-hand pane, click the `Clone a Git Repository and add the clone to this view`
-1. When prompted, add this *Git* repository in the `URI` field
-  - `git://github.com/MythTV-Clients/MythTV-Android-Frontend.git`
-1. When running *Eclipse*, some users may see 'out of memory' errors. These can be solved by editing the eclipse.ini file. See: [Issue 77](https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues/77) for details.
+## Host Configuration
+1. `cd ~/source`
+1. `unzip adt-bundle-<os_platform>/eclipse`
+1. Optional: For convenience, rename the directory just created:
+ - `mv adt-bundle-<os_platform> adt`
+1. 64 bit *Mythbuntu* users may need to install 32 libraries:
+ - `sudo apt-get install ia32-libs`
+1. Users may need to install their distribution's *Java* package:
+ - `sudo apt-get install java-common`
+1. Edit the `~/source/adt/eclipse/eclipse.ini` file, see: _Recommended Additions to `eclipse.ini`_
+1. Adjust the SDK user's $PATH variable, see: _Suggested `$PATH` Configuration_ below
+1. For additional detail, refer to [SDK Setup](http://developer.android.com/sdk/installing/bundle.html)
 
+## *Eclipse* Development Environment Configuration
+1. From the command line, type `eclipse`
+1. Install the *Maven* plugin
+ - From the `Help` menu, select `Install New Software`,
+ - Select `All Available Sites`,
+ - In the `Filter` box, enter `Maven`
+1. Upload a copy of *Mythtv Android Frontend* from *GitHub*
+ - Select the `Open Perspective` in the top right corner of the window,
+ - Select `Other`,
+ - Select `Git Repository Exploring`.
+ - In the Left-hand pane, click the `Clone a Git Repository and add the clone to this view`
+ - When prompted, add this *GitHub* repository in the `URI` field
+ - `git://github.com/MythTV-Clients/MythTV-Android-Frontend.git`
+
+#Huge hole here, the proper way to ?import? the project...
+
+## Build Work Flow
+1. Connect an *Android* device to a host *USB* port
+1. Switch to the `Git Repository Exploring` Perspective
+ - On the left, right click on *MythT-Android-Frontend* and select `Pull` to get the latest commit(s)
+1. Switch to the `Java` Perspective
+ - Click on `mythtv-android-frontend`,
+ - From the menu, select `Project` then `Clean...`,
+ - If desired, select file(s) under `src` and edit,
+ - Right click on `mythtv-android-frontend` and select `Run As` `Android Application`
+ - Select the device to use (there will likely be only one)
+ - To observe program flow, maximize the `LogCat` window (lower right)
+
+### Comments About *Maven*
+As part of this Open Source project, most of underlying methods used
+to access the *MythTV Services API* have been placed in a seperate
+repository and are available to any developer/project via the *Maven* plugin,
+and its source is also on *GitHub*.
+
+This means that the source code for that portion of the project was _not_
+downloaded in the above instructions. Rather, it is read in at build time.
+
+If the project changes the *Maven* release and references it in the
+source, builds can fail until the *Maven* libraries have been synced.
+To see their status, visit: (http://search.maven.org/#search|ga|1|org.mythtv)
+
+### Recommended Additions to `eclipse.ini`
+
+Note: Delete any existing properties that match the following:
+
+<pre>
+-XX:-UseParallelGC
+-XX:-UseConcMarkSweepGC
+-XX:+UseFastAccessorMethods
+-DMAVEN_OPTS="-Xms64m –Xmx128m"
+-Xmn128m
+-Xss1m
+-XX:PermSize=128m
+-XX:MaxPermSize=384m
+-Xms768m
+-Xmx1024m
+</pre>
+
+The above should be adjusted based on the user's system memory size.
+
+### Suggested `$PATH` Configuration (to be added to user's `.bachrc` script for example)
+<pre>
+export ANDROID_HOME=~/source/adt/sdk
+
+type eclipse 2> /dev/null
+if [ $? -ne 0 ]; then
+   PATH=~/source/adt/eclipse:$PATH
+fi
+
+type android 2> /dev/null
+if [ $? -ne 0 ]; then
+   PATH=$ANDROID_HOME/tools:$PATH
+fi
+
+type adb 2> /dev/null
+if [ $? -ne 0 ]; then
+   PATH=$ANDROID_HOME/platform-tools:$PATH
+fi
+</pre>
