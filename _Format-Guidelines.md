@@ -20,4 +20,4 @@ pages/text look the same.
     Sample Line 2
     etc.
 </pre>
-That's it, for now.
+That's it, for now!
