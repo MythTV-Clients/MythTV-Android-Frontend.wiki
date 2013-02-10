@@ -24,9 +24,9 @@ Here's how to get started.
 1. In this *Wiki* the download directory will be `~/source`
 1. Note that these instructions were written using *\*buntu* platforms
 
-## Host Configuration
+## *ADT Bundle* Configuration
 1. `cd ~/source`
-1. `unzip adt-bundle-<os_platform>/eclipse`
+1. `unzip adt-bundle-<os_platform>.zip`
 1. Optional: For convenience, rename the directory just created:
  - `mv adt-bundle-<os_platform> adt`
 1. 64 bit *Mythbuntu* users may need to install 32 bit libraries:
@@ -57,20 +57,24 @@ Here's how to get started.
 #Huge hole here, the proper way to ?import? the project...
 
 ## Build Work Flow
+Not all of the steps listed below are required for any given
+change, however, they are listed here for convenience.
+
 1. Connect an *Android* device to a host *USB* port
 1. Switch to the `Git Repository Exploring` Perspective
- - On the left, right click on *MythT-Android-Frontend* and select `Pull` to get the latest commit(s)
+ - On the left-hand window, right click on *MythT-Android-Frontend* and select `Pull` to get the latest commit(s)
 1. Switch to the `Java` Perspective
- - Click on `mythtv-android-frontend`,
- - From the menu, select `Project` then `Clean...`,
+ - From the menu bar, select `Project` then `Clean...`,
+ - Right click on `mythtv-android-frontend` and select `Maven`, `Update Project` and `OK`
  - If desired, select file(s) under `src` and edit,
- - Right click on `mythtv-android-frontend` and select `Run As` `Android Application`
+ - Right click on `mythtv-android-frontend` and select `Run As` then `Android Application`
  - Select the device to use (there will likely be only one)
  - To observe program flow, maximize the `LogCat` window (lower right)
+1. There is a `README` file included with the source. It has additional items of interest to developers.
 
 ### Comments About *Maven*
 As part of this Open Source project, most of underlying methods used
-to access the *MythTV Services API* have been placed in a seperate
+to access the *MythTV Services API* have been placed in a separate
 repository and are available to any developer/project via the *Maven* plugin,
 and its source is also on *GitHub*.
 
@@ -79,7 +83,7 @@ downloaded in the above instructions. Rather, it is read in at build time.
 
 If the project changes the *Maven* release and references it in the
 source, builds can fail until the *Maven* libraries have been synced.
-To see their status, visit: (http://search.maven.org/#search|ga|1|org.mythtv)
+To see their status, visit: [The Central Repository](http://search.maven.org/#search|ga|1|org.mythtv)
 
 ### Recommended Additions to `eclipse.ini`
 
@@ -100,7 +104,7 @@ Note: Delete any existing properties that match the following:
 
 The above should be adjusted based on the user's system memory size.
 
-### Suggested `$PATH` Configuration (to be added to user's `.bachrc` script for example)
+### Suggested `$PATH` Configuration (to be included in a `.bashrc` file for example)
 <pre>
 export ANDROID_HOME=~/source/adt/sdk
 
