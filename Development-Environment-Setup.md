@@ -1,10 +1,3 @@
-#This Wiki is under construction, but it's in pretty good shape.
-
-#TODO:
- - When asked to restart, say no for Egit and yes after Maven verify
-that both are required.
- - Fix the Huge hole section!
-
 # What's this for?
 Some users may want to build *MythTV-Android-Frontend* from source. This enables them to
 get the latest version of the code, use enhanced debugging tools
@@ -45,16 +38,26 @@ Here's how to get started.
  - In the filter box under the above, enter `maven`
  - Wait until the `Name` box populates
  - Click on the `Select All`, `Next` and `Finish` buttons
-1. Repeat the previous step replacing `Maven` with `EGit`
+ - On the first pass, select `No` when asked to restart on the second pass, say `Yes`
+1. Repeat the previous step replacing `maven` with `egit`
 1. Upload a copy of *Mythtv Android Frontend* from *GitHub*
  - Select the `Open Perspective` (small box on the left side of the tab in the upper right of the screen),
  - Select `Other`,
  - Select `Git Repository Exploring`.
- - In the Left-hand pane, click the `Clone a Git Repository and add the clone to this view`
- - When prompted, add this *GitHub* repository in the `URI` field
- - `git://github.com/MythTV-Clients/MythTV-Android-Frontend.git`
-
-#Huge hole here, the proper way to ?import? the project...
+ - In the Left-hand pane, click on `Clone a Git Repository`
+ - In the popup, select `GitHub`
+ - In the `Search` box, enter `MythTV-Android-Frontend` and click on `Search`
+ - Select the entry that says: `MythTV-Clients/MythTV-Android-Frontend`
+ - Click on `Next` and on the next page: `Select All`, `Next` on the next page: `Finish`
+ - In the upper-right, select the `Java` perspective
+ - From the menu, select `File`, `Import...`
+ - On the popup, expand `Maven` and choose `Existing Maven Project`
+ - On the next popup, search for the directory used above (probably ~/workspace/MythTV-Android-Frontend`
+ - Click on `Next` and then `Finish`
+ - In the next popup, `Select All` and `Finish`
+ - Expect to see an `Unsigned content` warning
+ - When asked if you want to restart, click on `Yes`
+ - An automatic build will start, give it some time and errors will go away.
 
 ## Build Work Flow
 Not all of the steps listed below are required for any given
