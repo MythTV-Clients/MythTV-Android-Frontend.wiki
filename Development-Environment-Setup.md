@@ -1,16 +1,19 @@
 #This Wiki is under construction, but it's in pretty good shape.
 
-#TODO: When asked to restart, say no for Egit and yes after Maven
+#TODO:
+ - When asked to restart, say no for Egit and yes after Maven verify
+that both are required.
+ - Fix the Huge hole section!
 
 # What's this for?
 Some users may want to build *MythTV-Android-Frontend* from source. This enables them to
 get the latest version of the code, use enhanced debugging tools
 and even make local changes to suit their needs.
 
-In the following, there are references to *ADT* and *Eclipse*.
-They are defined as follows:
- -  *ADT*, the *Android Developer Tools*
- - *Eclipse*, a Software Development Kit
+In the following, there are references to *ADT* and *Eclipse*,
+which are:
+ - *Android Developer Tools*
+ -  A Software Development Kit
 
 Here's how to get started.
 
@@ -19,29 +22,32 @@ Here's how to get started.
 1. Click on `Download` and select the proper `Package` for the host's `Platform`
 1. Agree to the `terms and conditions`
 1. In this *Wiki* the download directory will be `~/source`
-1. Note that these instructions were developed on *\*buntu* platforms
+1. Note that these instructions were written using *\*buntu* platforms
 
 ## Host Configuration
 1. `cd ~/source`
 1. `unzip adt-bundle-<os_platform>/eclipse`
 1. Optional: For convenience, rename the directory just created:
  - `mv adt-bundle-<os_platform> adt`
-1. 64 bit *Mythbuntu* users may need to install 32 libraries:
+1. 64 bit *Mythbuntu* users may need to install 32 bit libraries:
  - `sudo apt-get install ia32-libs`
 1. Users may need to install their distribution's *Java* package:
  - `sudo apt-get install java-common`
-1. Edit the `~/source/adt/eclipse/eclipse.ini` file, see: _Recommended Additions to `eclipse.ini`_
+1. Edit the `~/source/adt/eclipse/eclipse.ini` file, see: _Recommended Additions to `eclipse.ini`_ below
 1. Adjust the SDK user's $PATH variable, see: _Suggested `$PATH` Configuration_ below
-1. For additional detail, refer to [SDK Setup](http://developer.android.com/sdk/installing/bundle.html)
+1. For additional detail, refer to [Setting Up the ADT Bundle](http://developer.android.com/sdk/installing/bundle.html)
 
 ## *Eclipse* Development Environment Configuration
 1. From the command line, type `eclipse`
 1. Install the *Maven* plugin
- - From the `Help` menu, select `Install New Software`,
- - Select `All Available Sites`,
- - In the `Filter` box, enter `Maven`
+ - From the `Help` menu, select `Install New Software...`,
+ - In the `Work with:` box, select `--All Available Sites--`,
+ - In the filter box under the above, enter `maven`
+ - Wait until the `Name` box populates
+ - Click on the `Select All`, `Next` and `Finish` buttons
+1. Repeat the previous step replacing `Maven` with `EGit`
 1. Upload a copy of *Mythtv Android Frontend* from *GitHub*
- - Select the `Open Perspective` in the top right corner of the window,
+ - Select the `Open Perspective` (small box on the left side of the tab in the upper right of the screen),
  - Select `Other`,
  - Select `Git Repository Exploring`.
  - In the Left-hand pane, click the `Clone a Git Repository and add the clone to this view`
