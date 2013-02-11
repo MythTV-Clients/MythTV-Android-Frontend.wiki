@@ -6,7 +6,7 @@ and even make local changes to suit their needs.
 In the following, there are references to *ADT* and *Eclipse*,
 which are:
  - *Android Developer Tools*
- -  A Software Development Kit
+ - *Eclipse IDE for Java Developers*
 
 Here's how to get started.
 
