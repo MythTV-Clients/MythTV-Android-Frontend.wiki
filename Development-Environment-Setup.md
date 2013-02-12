@@ -114,17 +114,17 @@ The above should be adjusted based on the user's system memory size.
 <pre>
 export ANDROID_HOME=~/source/adt/sdk
 
-type eclipse 2>&1 > /dev/null
+type -P eclipse > /dev/null
 if [ $? -ne 0 ]; then
    PATH=~/source/adt/eclipse:$PATH
 fi
 
-type android 2>&1 > /dev/null
+type -P android > /dev/null
 if [ $? -ne 0 ]; then
    PATH=$ANDROID_HOME/tools:$PATH
 fi
 
-type adb 2>&1 > /dev/null
+type -P adb > /dev/null
 if [ $? -ne 0 ]; then
    PATH=$ANDROID_HOME/platform-tools:$PATH
 fi
