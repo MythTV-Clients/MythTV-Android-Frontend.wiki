@@ -103,8 +103,8 @@ Note: Delete any existing properties that match the following:
 -Xss1m
 -XX:PermSize=128m
 -XX:MaxPermSize=384m
--Xms768m   <<<<< These 2 probably will already exist, choose 1 size
--Xmx1024m  <<<<<
+-Xms768m   -----> These 2 probably will already exist, choose 1 size
+-Xmx1024m  ----->
 </pre>
 
 The above should be adjusted based on the user's system memory size.
