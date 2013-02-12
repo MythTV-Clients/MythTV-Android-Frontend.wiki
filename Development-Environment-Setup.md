@@ -32,30 +32,30 @@ Here's how to get started.
 
 ## *Eclipse* Development Environment Configuration
 1. From the command line, type `eclipse`
+1. Click on the `X` in the upper-left to dismiss the splash screen
 1. Install the *Maven* plugin
  - From the `Help` menu, select `Install New Software...`,
  - In the `Work with:` box, select `--All Available Sites--`,
  - In the filter box under the above, enter `maven`
  - Wait until the `Name` box populates
- - Click on the `Select All`, `Next` and `Finish` buttons
+ - Click on the `Select All`, `Next` `Next` and `Finish` buttons
  - On the first pass, select `No` when asked to restart on the second pass, say `Yes`
 1. Repeat the previous step replacing `maven` with `egit`
 1. Upload a copy of *Mythtv Android Frontend* from *GitHub*
  - Select the `Open Perspective` (small box on the left side of the tab in the upper right of the screen),
- - Select `Other`,
  - Select `Git Repository Exploring`.
  - In the Left-hand pane, click on `Clone a Git Repository`
- - In the popup, select `GitHub`
+ - In the popup, select `GitHub`, click on `Next`
  - In the `Search` box, enter `MythTV-Android-Frontend` and click on `Search`
  - Select the entry that says: `MythTV-Clients/MythTV-Android-Frontend`
  - Click on `Next` and on the next page: `Select All`, `Next` on the next page: `Finish`
- - In the upper-right, select the `Java` perspective
+ - In the upper-right, select the `Java` Perspective
  - From the menu, select `File`, `Import...`
- - On the popup, expand `Maven` and choose `Existing Maven Project`
+ - On the popup, expand `Maven` and choose `Existing Maven Projects`
  - On the next popup, search for the directory used above (probably ~/workspace/MythTV-Android-Frontend`
  - Click on `Next` and then `Finish`
  - In the next popup, `Select All` and `Finish`
- - Expect to see an `Unsigned content` warning
+ - Expect to see a `Security Warning`
  - When asked if you want to restart, click on `Yes`
  - An automatic build will start, give it some time and errors will go away.
 
@@ -65,13 +65,15 @@ change, however, they are listed here for convenience.
 
 1. Connect an *Android* device to a host *USB* port
 1. Switch to the `Git Repository Exploring` Perspective
- - On the left-hand window, right click on *MythT-Android-Frontend* and select `Pull` to get the latest commit(s)
+ - On the left-hand window, right click on `MythT-Android-Frontend` and select `Pull` to get the latest commit(s)
 1. Switch to the `Java` Perspective
  - From the menu bar, select `Project` then `Clean...`,
- - Right click on `mythtv-android-frontend` and select `Maven`, `Update Project` and `OK`
- - If desired, select file(s) under `src` and edit,
- - Right click on `mythtv-android-frontend` and select `Run As` then `Android Application`
+ - Right click on `mythtv-android-frontend` and select `Maven`, `Update Project...` and `OK`
+ - If desired, select file(s) under `MythTV-Android-Frontend` `src` and edit,
+ - Right click on `MythTV-Android-Frontend` and select `Run As` then `Android Application`
  - Select the device to use (there will likely be only one)
+ - For installation errors, see the `Console` window and follow its instructions
+ - The first time the above is done, answer `Yes` to `Automatically Monitor LogCat`
  - To observe program flow, maximize the `LogCat` window (lower right)
 1. There is a `README` file included with the source. It has additional items of interest to developers.
 
@@ -101,8 +103,8 @@ Note: Delete any existing properties that match the following:
 -Xss1m
 -XX:PermSize=128m
 -XX:MaxPermSize=384m
--Xms768m
--Xmx1024m
+-Xms768m   <<<<< These 2 probably will already exist, choose 1 size
+-Xmx1024m  <<<<<
 </pre>
 
 The above should be adjusted based on the user's system memory size.
