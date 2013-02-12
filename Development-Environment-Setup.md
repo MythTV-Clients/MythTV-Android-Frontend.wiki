@@ -33,16 +33,17 @@ Here's how to get started.
 ## *Eclipse* Development Environment Configuration
 1. From the command line, type `eclipse`
 1. Click on the `X` in the upper-left to dismiss the splash screen
-1. Install the *Maven* plugin
+1. Install the *Maven*, *Eclipse Git* and *Simple Logging Facade for Java* plugins
  - From the `Help` menu, select `Install New Software...`,
  - In the `Work with:` box, select `--All Available Sites--`,
  - In the filter box under the above, enter `maven`
  - Wait until the `Name` box populates
  - Click on the `Select All`, `Next` `Next` and `Finish` buttons
- - On the first pass, select `No` when asked to restart on the second pass, say `Yes`
-1. Repeat the previous step replacing `maven` with `egit`
+ - When asked to restart click `Yes`
+1. Repeat the previous bullet points replacing `maven` with `egit` and `slf4j`
+ - __N.B.__: When installing `SLF4J`, choose only the `Maven Integration for Eclipse` version
 1. Upload a copy of *Mythtv Android Frontend* from *GitHub*
- - Select the `Open Perspective` (small box on the left side of the tab in the upper right of the screen),
+ - Select the `Open` Perspective (small box on the left side of the tab in the upper right of the screen),
  - Select `Git Repository Exploring`.
  - In the Left-hand pane, click on `Clone a Git Repository`
  - In the popup, select `GitHub`, click on `Next`
@@ -113,17 +114,17 @@ The above should be adjusted based on the user's system memory size.
 <pre>
 export ANDROID_HOME=~/source/adt/sdk
 
-type eclipse 2> /dev/null
+type eclipse 2>&1 > /dev/null
 if [ $? -ne 0 ]; then
    PATH=~/source/adt/eclipse:$PATH
 fi
 
-type android 2> /dev/null
+type android 2>&1 > /dev/null
 if [ $? -ne 0 ]; then
    PATH=$ANDROID_HOME/tools:$PATH
 fi
 
-type adb 2> /dev/null
+type adb 2>&1 > /dev/null
 if [ $? -ne 0 ]; then
    PATH=$ANDROID_HOME/platform-tools:$PATH
 fi
