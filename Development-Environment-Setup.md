@@ -53,7 +53,7 @@ Here's how to get started.
  - In the upper-right, select the `Java` Perspective
  - From the menu, select `File`, `Import...`
  - On the popup, expand `Maven` and choose `Existing Maven Projects`
- - On the next popup, search for the directory used above (probably ~/workspace/MythTV-Android-Frontend`
+ - On the next popup, search for the directory used above (probably `~/workspace/MythTV-Android-Frontend`
  - Click on `Next` and then `Finish`
  - In the next popup, `Select All` and `Finish`
  - Expect to see a `Security Warning`
