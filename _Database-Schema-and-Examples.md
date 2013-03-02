@@ -1,7 +1,7 @@
 
-##Database Schema `version 106`##
-The following is a snapshot of the Development 1.1.0 database.
-###Creation Commands###
+##Database Schema `version 106`
+The following is a snapshot of a 1.10.0 database.
+###Creation Commands
 
 
 <pre>
@@ -228,16 +228,16 @@ CHANNEL_ID INTEGER,
 RECORD_ID INTEGER);
 </pre>
 
-##Single Row Examples##
+##Single Row Examples
  
-###`CLEANUP`###
+###`CLEANUP`
 <pre>
             _id = 1
             KEY = CLEANUP_PROGRAM_GUIDE
           VALUE = FALSE
           locale = en_US
 </pre>
-###`channel`###
+###`channel`
 <pre>
             _id = 1
         CHAN_ID = 8231
@@ -268,7 +268,7 @@ FREQUENCY_TABLE = default
    DEFAULT_AUTH = 
        HOSTNAME = mythbackend
 </pre>
-###`etag`###
+###`etag`
 <pre>
             _id = 1
        ENDPOINT = GET_CHANNEL_INFO_LIST
@@ -277,7 +277,7 @@ FREQUENCY_TABLE = default
            DATE = 1360986291249
        HOSTNAME = mythbackend
 </pre>
-###`location_profile`###
+###`location_profile`
 <pre>
              _id = 1
             TYPE = AWAY
@@ -290,7 +290,7 @@ PROTOCOL_VERSION =
      WOL_ADDRESS = 
         HOSTNAME = mythbackend
 </pre>
-###`playback_profile`###
+###`playback_profile`
 <pre>
           _id = 1
          TYPE = HOME
@@ -302,7 +302,7 @@ AUDIO_BITRATE = 192000
   SAMPLE_RATE = 48000
      SELECTED = 0
 </pre>
-###`program_group`###
+###`program_group`
 <pre>
           _id = 1
 PROGRAM_GROUP = 102 Minutes That Changed America
@@ -311,7 +311,7 @@ PROGRAM_GROUP = 102 Minutes That Changed America
       INETREF = 144431
      HOSTNAME = mythbackend
 </pre>
-###`recorded`###
+###`recorded`
 <pre>
           _id = 1
    START_TIME = 1223773200000
@@ -357,14 +357,14 @@ STORAGE_GROUP = Default
    START_TIME = 1360987200000
      HOSTNAME = mythbackend
 </pre>
-###`status`###
+###`status`
 <pre>
           _id = 1
           KEY = MASTER_BACKEND_CONNECTED
         VALUE = FALSE
          DATE = 1360980295868
 </pre>
-###`upcoming`###
+###`upcoming`
 <pre>
           _id = 1
    START_TIME = 1360987200000

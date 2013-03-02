@@ -23,7 +23,7 @@ automatically or they can be entered manually if something needs changing.)
 `Home` is intended for accessing a *MythTV* backend within an intranet.
 That's most likely going to be a home
 [Private Network](http://en.wikipedia.org/wiki/Private_network).
-`Away` was designed for those users that want to access the same
+`Away` was designed for those users that want to access a
 backend remotely, e.g. while riding
 the bus to work, or from a friends house.
 
@@ -34,22 +34,12 @@ It's possible that a `Home` user may have more than one route
 to their backend, but it's even more likely that an `Away`
 user would have multiple routes.
 
-Note that in the current design, the *MythTV Android Frontend*
-may only be used to access a single *MythTV* backend. The key thing to
-remember is that only one *MythTV* database should be accessed. This rule
-also applies to users with multiple backends on virtual machines or
-chroot jails.
-
-###What if there's a need to switch between two (or more) backends?
-As just mentioned, this isn't supported. But, it can be done.
-
-Using the *Android*'s tools,`Force stop` the application, `Clear data`,
-`Clear cache`, find the files under:
-`/Root/Android/data/org.mythtv/cache`
-and delete all of them. Restart the application
-and from the initial screen, select `Preferences` and `Selected Home Profile`.
-Choose the 'other' backend's profile and exit the screen.
-Select `Home` and data from the 'other' backend will be retrieved automatically.
+*MythTV Android Frontend* is able to keep data from multiple backends
+in its database.
+The hostname (as known to *MythTV*) is used to choose which information
+in the database will be used. Typically, that's the same as the output
+of the `hostname` command. But if non-default entries have been made in
+`mysql.txt` (0.25) or `config.xml` (0.26 and above) then that name is used.
 
 ###What's required to set up `Away` profiles for a remote location?
 There's nothing stopping users from putting
@@ -60,6 +50,15 @@ Please see: [Access MythTV Master Backend via SSH](Access-MythTV-Master-Backend-
 ###Some icons don't do anything, what's up with that?
 This project is under development and some features haven't been completed.
 For a list of working features, see: [Feature Status](Feature-Status).
+
+###What to do when Recordings are synced, and an error message prints
+If a message says "Recorded Program...", but has "(Backend error(s) detected)" at the
+end, it means that the backend has invalid timestamps in the
+progstart and or progend columns in the recorded table. The following may
+help locate such recordings:
+<pre>
+SELECT title,progstart,progend FROM recorded ORDER BY progstart DESC,progend DESC;
+</pre>
 
 ###Explain the status of some entries on the *Issues* page.
 Users are encouraged to submit bugs or questions on on the

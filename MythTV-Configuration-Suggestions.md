@@ -10,7 +10,8 @@ What version of *MythTV* is running? The answer can be found by typing:
 <pre>
 MythTV Version : v0.27-pre-85-g6122c1b
 </pre>
-and the version **must** be `v0.25` or higher.
+and the version **must** be `v0.25` or higher. Note that v0.26 and above have
+significant changes that improve data transfer.
 
 ###What are the requirements for *Mythtv for Android* and *Zeroconf*?
 *Mythtv Android Frontend* tries to locate all *MythTV* backend and frontend machines.
