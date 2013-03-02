@@ -36,16 +36,16 @@ session, however, they are listed here for convenience.
 1. If the tool's windows get completely lost, from the `Window` menu select `Reset Perspective...`
 
 ### Suggested `$PATH` Configuration (to be included in a `.bashrc` file for example)
-<pre>
-export ANDROID_HOME=~/source/android-sdk-<platform>/sdk
 
-type -P android > /dev/null
-if [ $? -ne 0 ]; then
-   PATH=$ANDROID_HOME/tools:$PATH
-fi
+    export ANDROID_HOME=~/source/android-sdk-<platform>/sdk
+    
+    type -P android > /dev/null
+    if [ $? -ne 0 ]; then
+       PATH=$ANDROID_HOME/tools:$PATH
+    fi
+    
+    type -P adb > /dev/null
+    if [ $? -ne 0 ]; then
+       PATH=$ANDROID_HOME/platform-tools:$PATH
+    fi
 
-type -P adb > /dev/null
-if [ $? -ne 0 ]; then
-   PATH=$ANDROID_HOME/platform-tools:$PATH
-fi
-</pre>
