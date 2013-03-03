@@ -12,7 +12,7 @@ application. Note that the *MythTV Services API* does not support `Live TV`, the
 - Music - Not Implemented
 - Pictures - Not Implemented
 
-## 1.10.0, 1.0.4 and 1.0.3:
+## 1.10, 1.0.4 and 1.0.3:
 - Recordings - Works as above.
 - Upcoming - Fully Implemented
 - Guide - Fully Implemented
@@ -21,4 +21,4 @@ application. Note that the *MythTV Services API* does not support `Live TV`, the
 - Music - Not Implemented
 - Pictures - Not Implemented
 
-Please see the [1.10.0 Release Notes](1.10.0-Release-Notes) for details.
+Please see the [1.10 Release Notes](1.10.0-Release-Notes) for details.
