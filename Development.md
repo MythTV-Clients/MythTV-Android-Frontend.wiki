@@ -1,5 +1,5 @@
 ###Keep all development instructions on individual pages. Prefix their page names with an underscore.
-Place a brief descriptions here and link to the pages.
+Place brief descriptions here and link to the pages.
 
 ###Development Setup
 1. To setup a full development environment, see [Development Environment](https://github.com/MythTV-Clients/MythTV-Android-Frontend/wiki/_Development-Environment-Setup)
