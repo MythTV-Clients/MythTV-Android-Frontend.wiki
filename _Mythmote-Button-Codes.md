@@ -1,6 +1,6 @@
 # Button to Keycode Translation
 
-`Mythmote` used the `Services API` to send keycodes to the
+*Mythmote* (as packaged with *MythTV Android Frontend*) uses the *Services API* to send keycodes to the
 frontend. For example:
 
     http://<frontendIP>:6547/Frontend/SendAction?Action=SELECT
