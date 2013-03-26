@@ -5,7 +5,7 @@ frontend. For example:
 
     http://<frontendIP>:6547/Frontend/SendAction?Action=SELECT
 
-Would return the following to a browser:
+Returns:
 
     <bool>true</bool>
 
