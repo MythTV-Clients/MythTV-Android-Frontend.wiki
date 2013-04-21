@@ -13,6 +13,9 @@ MythTV Version : v0.27-pre-85-g6122c1b
 and the version **must** be `v0.25` or higher. Note that v0.26 and above have
 significant changes that improve data transfer.
 
+**Warning** 0.27-pre2-890-g0770c5d breaks `mythtranscode`, see
+[Trac ticket 11497](http://code.mythtv.org/trac/ticket/11497).
+
 ###What are the requirements for *Mythtv for Android* and *Zeroconf*?
 *Mythtv Android Frontend* tries to locate all *MythTV* backend and frontend machines.
 In order for the application to automatically discover these services, make sure
