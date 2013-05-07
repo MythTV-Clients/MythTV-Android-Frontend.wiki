@@ -16,6 +16,9 @@ significant changes that improve data transfer.
 **Warning** 0.27-pre2-890-g0770c5d breaks `mythtranscode`, see
 [Trac ticket 11497](http://code.mythtv.org/trac/ticket/11497).
 
+**Warning** in 0.27-pre2, the Recording Rules no longer works due to
+[Commit 286593](code.mythtv.org/trac/changeset/286593)
+
 ###What are the requirements for *Mythtv for Android* and *Zeroconf*?
 *Mythtv Android Frontend* tries to locate all *MythTV* backend and frontend machines.
 In order for the application to automatically discover these services, make sure
