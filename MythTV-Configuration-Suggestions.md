@@ -10,14 +10,16 @@ What version of *MythTV* is running? The answer can be found by typing:
 <pre>
 MythTV Version : v0.27-pre-85-g6122c1b
 </pre>
-and the version **must** be `v0.25` or higher. Note that v0.26 and above have
+and the version **must** be `v0.25` or higher. Note that `v0.26` and above have
 significant changes that improve data transfer.
 
 **Warning** 0.27-pre2-890-g0770c5d breaks `mythtranscode`, see
 [Trac ticket 11497](http://code.mythtv.org/trac/ticket/11497).
 
 **Warning** in 0.27-pre2, the Recording Rules no longer works due to
-[Commit 286593](code.mythtv.org/trac/changeset/286593)
+[Trac ticket 11495](http:code.mythtv.org/trac/ticket/11495)
+
+`mythbackend` must not be started with the `--noupnp` option.
 
 ###What are the requirements for *Mythtv for Android* and *Zeroconf*?
 *Mythtv Android Frontend* tries to locate all *MythTV* backend and frontend machines.
@@ -35,8 +37,6 @@ and enabling the *avahi-daemon*.
 there, seek help via the distribution's form or be sure that the `--disable-libdns-sd` option
 wasn't used if building from source. Builds also need the proper header files, `apt-get install
 libdnssd-dev` in *Ubuntu*, (expect to have: `dns_sd.h`.)
-
-The backend must not be started with the `--noupnp` option.
 
 Finally, there have been two confirmed reports that if the backend's hostname
 contains a dot, then *Mythtv Android Frontend* won't discover the backend.
