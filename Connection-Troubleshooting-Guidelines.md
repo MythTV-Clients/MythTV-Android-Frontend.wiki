@@ -59,6 +59,11 @@ They shouldn't be required by a user of this application. They're just here to
 document their availability and get users started if that level of analysis
 is needed.
 
+1. `Logcat`
+
+    Please see: [*Logcat Extreme*](_Collecting-Log-Files) for instructions on how to 
+upload logs.
+
 1. `tcpdump`
 
     If nothing is seen in the backend logs, then the messages from
