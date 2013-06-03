@@ -13,11 +13,15 @@ MythTV Version : v0.27-pre-85-g6122c1b
 and the version **must** be `v0.25` or higher. Note that `v0.26` and above have
 significant changes that improve data transfer.
 
-**Warning** 0.27-pre2-890-g0770c5d breaks `mythtranscode`, see
+**Warning:** 0.27-pre2-890-g0770c5d breaks `mythtranscode --hls --hlsstream`,
+(and therefore recording playback,) see
 [Trac ticket 11497](http://code.mythtv.org/trac/ticket/11497).
+Building with `configure --enable-libfaac` works around this
+problem.
 
-**Warning** in 0.27-pre2, the Recording Rules no longer works due to
-[Trac ticket 11495](http:code.mythtv.org/trac/ticket/11495)
+**Warning:** In 0.27-pre2, the Recording Rules screen no longer works due to
+[Trac ticket 11495.](http:code.mythtv.org/trac/ticket/11495) Fix tested
+in 1.20.0 development sliding_menu branch.
 
 `mythbackend` must not be started with the `--noupnp` option.
 
