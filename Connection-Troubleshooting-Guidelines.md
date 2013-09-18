@@ -107,6 +107,9 @@ for others to look at.
 
 1. *tshark*
 
+    This is very useful because is can be run on a remote host without using a GUI.
+The results can then be copied to a local host and processed by *Wireshark*.
+
     A command line version of the above. An example is:
 <pre>
     tshark -i eth0 -ta -N nmt -T text -f "host tab0" -x
