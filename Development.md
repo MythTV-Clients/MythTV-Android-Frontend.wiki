@@ -1,6 +1,9 @@
 ###Keep all development instructions on individual pages. Prefix their page names with an underscore.
 Place brief descriptions here and link to the pages.
 
+###Translations Process
+1. For guidelines on submitting new translations, see[Translation Process](https://github.com/MythTV-Clients/MythTV-Android-Frontend/wiki/_Translation-Process)
+
 ###Development Setup
 1. To setup a full development environment, see [Development Environment](https://github.com/MythTV-Clients/MythTV-Android-Frontend/wiki/_Development-Environment-Setup)
 1. To setup a monitor only development environment, see [Monitor Environment](https://github.com/MythTV-Clients/MythTV-Android-Frontend/wiki/_Monitor-Environment-Setup)

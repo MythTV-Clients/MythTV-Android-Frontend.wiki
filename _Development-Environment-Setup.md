@@ -42,7 +42,7 @@ Here's how to get started.
  - When asked to restart click `Yes`
 1. Repeat the previous bullet points replacing `maven` with `egit` and `slf4j`
  - __N.B.__: When installing `SLF4J`, choose only the `Maven Integration for Eclipse` version
-1. Upload a copy of *Mythtv Android Frontend* from *GitHub*
+1. Upload a copy of *MythTV Android Frontend* from *GitHub*
  - Select the `Open` Perspective (small box on the left side of the tab in the upper right of the screen),
  - Select `Git Repository Exploring`.
  - In the Left-hand pane, click on `Clone a Git Repository`
