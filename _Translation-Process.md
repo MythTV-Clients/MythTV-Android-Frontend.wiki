@@ -17,11 +17,16 @@ The followins steps are recommended:
  - Choose the `translations` *Label* too
  - This will track the submission and alert others that it's in progress
  - By using the *issues* list, contributors can talk to others, perhaps splitting the job of translating in half...
+
+####Submitting the new (or updated) translations
+
+There are two ways to submit translations work:
+
+1. In *GitHub*, complete the work and issue a `Pull Request` (preferred)
 1. Get a copy of the [default translations](https://github.com/MythTV-Clients/MythTV-Android-Frontend/blob/master/res/values/strings.xml)
  - Using any editing tool (that supports the character set of interest,) complete the translation
-1. Submitting the new translation
- - In *GitHub*, use a `Pull Request`, or
- - Just paste the new `strings.xml` file to the newly created issue
- - A developer will add the new translation to the official source
+ - Paste the new `strings.xml` file to the newly created issue
 
-###And most important, thanks for helping the *MythTV Android Frontend* project!!!
+A developer will merge the new translation to the official source.
+
+####And most important, thanks for helping the *MythTV Android Frontend* project!!!
