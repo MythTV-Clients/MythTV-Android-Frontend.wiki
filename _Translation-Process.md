@@ -22,11 +22,13 @@ The followins steps are recommended:
 
 There are two ways to submit translations work:
 
-1. In *GitHub*, complete the work and issue a `Pull Request` (preferred)
-1. Get a copy of the [default translations](https://github.com/MythTV-Clients/MythTV-Android-Frontend/blob/master/res/values/strings.xml)
+1. In *GitHub*, create a `fork` (preferred)
+ - Complete the translation in the private copy of [strings.xml](https://github.com/MythTV-Clients/MythTV-Android-Frontend/blob/master/res/values/strings.xml)
+ - Issue a `Pull Request`
+1. Get a copy of [strings.xml](https://github.com/MythTV-Clients/MythTV-Android-Frontend/blob/master/res/values/strings.xml), the default translations file
  - Using any editing tool (that supports the character set of interest,) complete the translation
  - Paste the new `strings.xml` file to the newly created issue
 
-A developer will merge the new translation to the official source.
+A developer will merge the new translation with the official source.
 
 ####And most important, thanks for helping the *MythTV Android Frontend* project!!!
