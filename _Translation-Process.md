@@ -14,7 +14,7 @@ The followins steps are recommended:
 1. If there are no existing translations or history of plans to create them,
  - Create a new [*issue*](https://github.com/MythTV-Clients/MythTV-Android-Frontend/issues/new)
  - For the `Title`, use "Add \<new language\> translation"
- - Choose the `translations` *Label* too
+ - A developer will set the `translations` *Label*
  - This will track the submission and alert others that it's in progress
  - By using the *issues* list, contributors can talk to others, perhaps splitting the job of translating in half...
 
