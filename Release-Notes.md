@@ -3,10 +3,10 @@
 This page is under development. It will store store links to
 all release note pages.
 
-- [1.20](Release-Notes/_1.20)
-- [1.10](Release-Notes/_1.10)
-- [1.0.4](Release-Notes/_1.0.4)
-- [1.0.3](Release-Notes/_1.0.3)
+- [1.20](_1.20)
+- [1.10](_1.10)
+- [1.0.4](_1.0.4)
+- [1.0.3](_1.0.3)
 
 <!---
 Link examples: full and relative
