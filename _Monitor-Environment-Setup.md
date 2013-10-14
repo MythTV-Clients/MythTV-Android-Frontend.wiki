@@ -10,7 +10,7 @@ Here's how to get started.
  - Note, skip over the *ADT Bundle* section
 1. Agree to the `terms and conditions`
 1. In this *Wiki* the download directory will be `~/source`
-1. That these instructions were written using *\*buntu* platforms
+1. These instructions were written using *Ubuntu* distrubitions
 
 ## *ADT Tools Only* Configuration
 1. `cd ~/source`
