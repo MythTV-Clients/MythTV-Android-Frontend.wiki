@@ -1,3 +1,7 @@
+<!---
+NOTE: This Wiki is referenced in the MythTV Android Frontend source, AND
+in the Play Store Recent changes section. DO NOT CHANGE its name!!!
+--->
 ###Release Note Archive
 
 This page is under development. It will store store links to

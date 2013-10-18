@@ -1,3 +1,7 @@
+<!---
+NOTE: This Wiki is referenced in the MythTV Android Frontend source,
+DO NOT CHANGE its name!!!
+--->
 These instructions explain how to access a *MythTV* Master backend remotely over *SSH* without
 exposing it to the public internet.
 

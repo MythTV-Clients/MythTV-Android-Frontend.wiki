@@ -1,3 +1,7 @@
+<!---
+NOTE: This Wiki is referenced in the MythTV Android Frontend source,
+DO NOT CHANGE its name!!!
+--->
 ###*MythTV Android Frontend* Translations (I18N)
 
 The project welcomes users willing to translate the

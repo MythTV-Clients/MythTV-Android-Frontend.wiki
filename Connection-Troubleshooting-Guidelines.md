@@ -1,3 +1,7 @@
+<!---
+NOTE: This Wiki is referenced in the MythTV Android Frontend source,
+DO NOT CHANGE its name!!!
+--->
 ###The "Cut It In Half" Introduction
 The phone/tablet is all setup and yet messages or (lack of) results keep suggesting
 that the *MythTV* backend can't be reached.  Or, the connection
