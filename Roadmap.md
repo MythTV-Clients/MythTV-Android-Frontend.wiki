@@ -15,14 +15,17 @@ Sorry!
 
 
 ## v1.40.0
-
+1. Video Library
+2. 
+3. 
 
 ## v1.30.x Bug Fixes
 
 
 ## v1.30.0
-* Location Profile refactor
-* Scheduling from guide
+1. Location Profile refactor
+2. Scheduling from guide
+3. 
 
 ## v1.20.x Bug Fixes
 
