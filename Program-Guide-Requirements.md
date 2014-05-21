@@ -17,7 +17,10 @@ Outline features, functions of the Program Guide
 ## Assumptions
 * Multiple channel sources can exist
 * Channels can be hidden per channel source
+* Proper configuration for the same channel on multiple sources is to have the MythTV DB channum and callsigns set the same
  * Consider displaying ONLY visible channels (non optional, based on BE settings)
+ * In 0.28-pre, the visible flag isn't send unless Detail=true is set AND, 
+ * invisible channels won't be returned. New rule, don't send Detail=true.
 
 ## Screen Flow
 Outline screen workflow across various sizes
